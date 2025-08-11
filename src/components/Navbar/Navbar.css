@@ -1,0 +1,15 @@
+.navbar {
+  padding: 20px 4%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.navbar .logo {
+  width: max(10%, 80px);
+}
+.navbar.profile {
+  width: 40px;
+}
